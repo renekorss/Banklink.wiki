@@ -1,0 +1,3 @@
+- PHP 7.1 or up
+- php-mbstring extension
+- openssl extension
