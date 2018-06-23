@@ -2,11 +2,11 @@
 
 # Usage
 
-- System requirements
-- Payment
-- Authentication
+- [[System requirements]]
+- [[Payment]]
+- [[Authentication]]
 
 # Upgrading
 
-- From 2.x to 3.0
-- From 1.x to 2.0
+- [[Upgrade from 2.x to 3.0]]
+- [[Upgrade from 1.x to 2.0]]
