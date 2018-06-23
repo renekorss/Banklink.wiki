@@ -34,7 +34,6 @@
   <?php echo $request->getRequestInputs(); ?>
   <input type="submit" value="Pay with SEB!" />
 </form>
-
 ````
 
 ## Response
