@@ -25,14 +25,14 @@
     // You can also add custom request data and/or override request data
     // Optional
     $request = $seb->getPaymentRequest(123453, 150, 'Example payment', 'EST', 'EUR', [
-      'VK_REF' => 'my_custom_reference_number', // Override reference number
-      'INAPP' => true // Pocopay specific example
+        'VK_REF' => 'my_custom_reference_number', // Override reference number
+        'INAPP' => true // Pocopay specific example
     ]);
 ?>
 
 <form method="POST" action="<?php echo $request->getRequestUrl(); ?>">
-  <?php echo $request->getRequestInputs(); ?>
-  <input type="submit" value="Pay with SEB!" />
+    <?php echo $request->getRequestInputs(); ?>
+    <input type="submit" value="Pay with SEB!" />
 </form>
 ````
 
@@ -49,24 +49,24 @@
 
     // Successful
     if ($response->wasSuccessful()) {
-      // Get whole array of response
-      $responseData    = $response->getResponseData();
+        // Get whole array of response
+        $responseData    = $response->getResponseData();
 
-      // User prefered language
-      $language        = $response->getLanguage();
+        // User prefered language
+        $language        = $response->getLanguage();
 
-      // Payment data
-      $orderId         = $response->getOrderId();
-      $sum             = $response->getSum();
-      $currency        = $response->getCurrency();
-      $sender          = $response->getSender();
-      $transactionId   = $response->getTransactionId();
-      $transactionDate = $response->getTransactionDate();
+        // Payment data
+        $orderId         = $response->getOrderId();
+        $sum             = $response->getSum();
+        $currency        = $response->getCurrency();
+        $sender          = $response->getSender();
+        $transactionId   = $response->getTransactionId();
+        $transactionDate = $response->getTransactionDate();
 
     // Failed
     } else {
-      // Payment data
-      $orderId         = $response->getOrderId(); // Order id to cancel order etc.
+        // Payment data
+        $orderId         = $response->getOrderId(); // Order id to cancel order etc.
     }
 ?>
 
