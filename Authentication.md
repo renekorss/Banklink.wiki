@@ -23,8 +23,8 @@
 ?>
 
 <form method="POST" action="<?php echo $request->getRequestUrl(); ?>">
-  <?php echo $request->getRequestInputs(); ?>
-  <input type="submit" value="Authenticate with SEB!" />
+    <?php echo $request->getRequestInputs(); ?>
+    <input type="submit" value="Authenticate with SEB!" />
 </form>
 ````
 
@@ -41,26 +41,26 @@
 
     // Successful
     if ($response->wasSuccessful()) {
-      // Get whole array of response
-      $responseData    = $response->getResponseData();
+        // Get whole array of response
+        $responseData    = $response->getResponseData();
 
-      // User prefered language
-      $language        = $response->getLanguage();
+        // User prefered language
+        $language        = $response->getLanguage();
 
-      // Authentication data
-      $userId          = $response->getUserId(); // Person ID
-      $userName        = $response->getUserName(); // Person name
-      $country         = $response->getUserCountry(); // Person country
-      $authDate        = $response->getAuthDate(); // Authentication response datetime
+        // Authentication data
+        $userId          = $response->getUserId(); // Person ID
+        $userName        = $response->getUserName(); // Person name
+        $country         = $response->getUserCountry(); // Person country
+        $authDate        = $response->getAuthDate(); // Authentication response datetime
 
-      // Method used for authentication
-      // Possible values: ID Card, Mobile ID, One-off code card, PIN-calculator, Code card or unknown
-      $authMethod      = $response->getAuthMethod();
+        // Method used for authentication
+        // Possible values: ID Card, Mobile ID, One-off code card, PIN-calculator, Code card or unknown
+        $authMethod      = $response->getAuthMethod();
 
     // Failed
     } else {
-      // Payment data
-      $orderId         = $response->getOrderId(); // Order id to cancel order etc.
+        // Payment data
+        $orderId         = $response->getOrderId(); // Order id to cancel order etc.
     }
 ?>
 
