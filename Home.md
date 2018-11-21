@@ -8,5 +8,5 @@
 
 # Upgrading
 
-- [[Upgrade from 2.x to 3.0]]
-- [[Upgrade from 1.x to 2.0]]
+- [[Upgrade from 2.x to 3.x]]
+- [[Upgrade from 1.x to 2.x]]
