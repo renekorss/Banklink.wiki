@@ -16,7 +16,7 @@
     );
 
     // Init banklink
-    $seb = new Banklink\SEB($protocol);
+    $seb = new Banklink\EE\SEB($protocol);
 
     // Get auth request object
     $request = $seb->getAuthRequest();
