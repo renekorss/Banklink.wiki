@@ -16,7 +16,7 @@
     );
 
     // Init banklink
-    $seb = new Banklink\SEB($protocol);
+    $seb = new Banklink\EE\SEB($protocol);
 
     // Set payment data and get payment request object
     // orderId, sum, message, language
