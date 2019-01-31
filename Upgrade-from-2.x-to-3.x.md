@@ -12,3 +12,12 @@
 ## Added support
 - Pocopay (`RKD\Banklink\EE\Pocopay`)
 - Luminor (`RKD\Banklink\EE\Luminor`)
+
+### Custom data
+
+    // You can add custom request data and/or override request data
+    // Optional
+    $request = $bankInstance->getPaymentRequest(123453, 150, 'Test makse', 'EST', 'EUR', [
+        'VK_REF' => 'my_custom_reference_number', // Override reference number
+        'INAPP' => true // Pocopay specific example
+    ]);
